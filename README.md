@@ -41,17 +41,26 @@ graph TD
 ### Run the Pipeline:
 
 1. **Clone the repository:**
+   
    `git clone https://github.com/guinbraga/btc_data_pipeline.git`
+   
    `cd btc_data_pipeline`
 2. **Install package requirements**
+
    If using pip:
+   
    `pip install -r requirements.txt`
 3. **Set up environment variables:**
+
    Copy the example environment file to create your local config:
+   
    `cp .env.example .env`
-4. **Start the infrastructure:**
-    Simply execute the startup script. It will boot the Docker network, launch the background ingestion layer, and attach the Spark processing engine to your terminal.
+5. **Start the infrastructure:**
+
+   Simply execute the startup script. It will boot the Docker network, launch the background ingestion layer, and attach the Spark processing engine to your terminal.
+   
     `chmod +x start.sh`
+   
    ` ./start.sh`
 
 ### Access the Dashboard:
