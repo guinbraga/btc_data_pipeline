@@ -35,3 +35,6 @@ services:
     depends_on:
       - influxdb
     restart: always
+    volumes:
+      - ./grafana_provisioning/dashboards:/etc/grafana/provisioning/dashboards
+      - ./grafana_provisioning/dashboards:/var/lib/grafana/dashboards
