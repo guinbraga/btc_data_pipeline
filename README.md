@@ -62,7 +62,7 @@ Grafana dashboards are automatically provisioned via Infrastructure-as-Code on s
 
 Grafana is able to query InfluxDB data to generate alerts to external sources. Below, an example with a low threshold (volatility >= 1) sending an alert to a Slack channel:
 
-![Slack Alert Demonstration](assets/grafana_alert_demo.gif)
+![Slack Alert Demonstration](assets/grafana_alert_demo.GIF)
 
 ## Project Structure
 
